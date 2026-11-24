@@ -16,6 +16,8 @@
         usbutils
         tldr
         vim
+        nil
+        nixd
       ];
     };
 }

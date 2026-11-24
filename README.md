@@ -14,12 +14,14 @@ https://www.youtube.com/watch?v=Wn-6Ls-yJAQ
 https://vimjoyer.com/nixmap/#focus=nixos-flake
 
 ## leo todo
-- purge all unused/different software
-- rename poseidon to something seomthing wsl
-
+- setup spotatui or other alternative spotify client
+- remove librewolf
+  - maybe keep small version of it as backup, but purge jonathan config
+- wallpaperengine for linux?
 - install zen/helium browser
   - with netflix support
-- update some aspects/configs based on jonathans
+
+- rename poseidon to something seomthing wsl
 - maybe laptop/darwin
 
 ## NixOS todo

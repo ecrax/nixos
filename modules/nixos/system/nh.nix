@@ -8,8 +8,7 @@ in
     {
       programs.nh = {
         enable = true;
-        # flake = "${config.users.users.${flakeConfig.user.username}.home}/.config/nixos-config";
-        flake = "/etc/nixos";
+        flake = "${config.users.users.${flakeConfig.user.username}.home}/nixos";
         clean = {
           enable = lib.mkDefault true;
           dates = "weekly";

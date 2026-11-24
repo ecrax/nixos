@@ -50,12 +50,12 @@
       };
 
       config = {
-        home.file = {
-          ".face.icon" = {
-            source = ./.face.icon;
-            force = true;
-          };
-        };
+        # home.file = {
+        #   ".face.icon" = {
+        #     source = ./.face.icon;
+        #     force = true;
+        #   };
+        # };
 
         programs.plasma = {
           enable = true;
