@@ -5,6 +5,7 @@
       (inputs.spotatui.packages.${pkgs.stdenv.hostPlatform.system}.default.overrideAttrs (old: {
         buildInputs = (old.buildInputs or [ ]) ++ [ pkgs.aws-lc ];
       }))
+      pkgs.soloist
     ];
   };
 }

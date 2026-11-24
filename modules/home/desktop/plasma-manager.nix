@@ -50,13 +50,6 @@
       };
 
       config = {
-        # home.file = {
-        #   ".face.icon" = {
-        #     source = ./.face.icon;
-        #     force = true;
-        #   };
-        # };
-
         programs.plasma = {
           enable = true;
           overrideConfig = config.plasma-manager.override;
@@ -69,6 +62,7 @@
             cursor = {
               theme = "Bibata-Modern-Ice";
               size = 24;
+              cursorFeedback = "Static";
             };
             splashScreen.theme = "None";
           };

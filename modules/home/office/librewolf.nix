@@ -111,26 +111,12 @@
               installation_mode = "normal_installed";
               private_browsing = true;
             };
-            # as per https://fleetdm.com/guides/block-firefox-extensions
-            "{446900e4-71c2-419f-a6a7-df9c091e268b}" = {
-              install_url = "https://addons.mozilla.org/firefox/downloads/latest/bitwarden-password-manager/latest.xpi";
-              installation_mode = "normal_installed";
-              private_browsing = true;
-            };
           };
           "3rdparty".Extensions = {
             "uBlock0@raymondhill.net".adminSettings = {
               userSettings = rec {
                 uiTheme = "dark";
                 cloudStorageEnabled = lib.mkForce false;
-
-                importedLists = [
-                  "https://raw.githubusercontent.com/gijsdev/ublock-hide-yt-shorts/master/list.txt"
-                  "https://raw.githubusercontent.com/laylavish/uBlockOrigin-HUGE-AI-Blocklist/main/list.txt"
-                  "https://raw.githubusercontent.com/Stevoisiak/Stevos-AI-Blocklist/refs/heads/main/GenAI-Blocklist.txt"
-                ];
-
-                externalLists = lib.concatStringsSep "\n" importedLists;
               };
 
               selectedFilterLists = [
@@ -148,10 +134,6 @@
                 "curben-phishing"
                 "plowe-0"
 
-                "https://raw.githubusercontent.com/gijsdev/ublock-hide-yt-shorts/master/list.txt"
-                "https://raw.githubusercontent.com/laylavish/uBlockOrigin-HUGE-AI-Blocklist/main/list.txt"
-                "https://raw.githubusercontent.com/Stevoisiak/Stevos-AI-Blocklist/refs/heads/main/GenAI-Blocklist.txt"
-
                 "adguard-generic"
                 "adguard-annoyance"
                 "adguard-social"
@@ -159,66 +141,12 @@
               ];
             };
           };
-          SanitizeOnShutdown = {
-            Cache = false;
-            Cookies = false;
-            History = false;
-            FormData = false;
-            Sessions = false;
-            SiteSettings = false;
-            Locked = false;
-          };
         };
 
         profiles.default = {
           id = 0;
           settings = profileSettings;
-          userChrome = ''
-            #PersonalToolbar{
-              --multirow-bmb-n-rows: 3; /* Control how many rows are shown before scrolling */
-              --multirow-bmb-row-margin: 2px; /* Control how much spacing is between rows */
-              max-height: none !important;
-            }
-            :root[BookmarksToolbarOverlapsBrowser] :where(#PersonalToolbar){
-              height: unset !important;
-            }
-
-            #PlacesToolbar > hbox:not(#PlacesToolbarDropIndicatorHolder){
-              display: block;
-              width: 100vw;
-            }
-
-            #PlacesToolbarItems{
-              display: flex;
-              flex-wrap: wrap;
-              /* --uc-bm-padding is defined in autohide_bookmarks_toolbar.css */
-              max-height: calc(var(--multirow-bmb-n-rows) * (4px + 1em + (2 * (var(--multirow-bmb-row-margin) + var(--uc-bm-padding,var(--bookmark-block-padding)))))) !important;
-              overflow-y:auto;
-              scrollbar-color: var(--lwt-accent-color,var(--toolbox-background-color,var(--toolbox-bgcolor))) var(--toolbar-background-color,var(--toolbar-bgcolor));
-              scrollbar-gutter: stable;
-              scrollbar-width: thin;
-            }
-
-            /* Hide the all-bookmarks button */
-            #PlacesChevron{ display: none }
-
-            /* Add some spacing between rows, inline margin is collapsed to prevent dragging issues */
-            #PlacesToolbarItems > .bookmark-item{
-              margin: var(--multirow-bmb-row-margin) 0 !important;
-              border-inline: 2px solid transparent;
-              visibility: visible !important; /* Just in case they would be hidden for some reason */
-            }
-          '';
         };
       };
-
-      xdg.mimeApps = {
-        enable = true;
-        defaultApplications = {
-          "x-scheme-handler/http" = "librewolf.desktop";
-          "x-scheme-handler/https" = "librewolf.desktop";
-        };
-      };
-
     };
 }
