@@ -56,7 +56,6 @@
         aurorae # remove for themes other than default breeze
         plasma-browser-integration
         konsole
-        ark
         okular
         kate
         ktexteditor

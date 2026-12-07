@@ -24,5 +24,12 @@
           "SpellcheckLanguage" = [ "en-US" "de-DE" ];
         };
       };
+
+      xdg.configFile."net.imput.helium/WidevineCdm/latest-component-updated-widevine-cdm" = {
+        force = true; # Chromium may overwrite the file, which would otherwise block the next activation
+        text = builtins.toJSON {
+          Path = "${pkgs.widevine-cdm}/share/google/chrome/WidevineCdm";
+        };
+      };
     };
 }

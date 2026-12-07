@@ -11,6 +11,13 @@
         ];
       };
 
+      bun = pkgs.mkShell {
+        packages = with pkgs; [
+          bun
+        ];
+        DO_NOT_TRACK = 1;
+      };
+
       rust =
         let
           fenix = inputs.fenix.packages.${system};

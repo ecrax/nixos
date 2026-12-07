@@ -42,7 +42,7 @@
         settings = {
           main = {
             dpi-aware = "yes";
-            font = "MesloLGM Nerd Font:size=10";
+            font = "JetBrainsMono Nerf Font:size=10";
             shell = lib.getExe pkgs.zsh;
             initial-color-theme = "dark";
             pad = "0x0"; # "10x10"

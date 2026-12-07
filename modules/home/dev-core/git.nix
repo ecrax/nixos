@@ -10,7 +10,11 @@
             name = config.user.username;
             inherit (config.user) email;
           };
+          pull = {
+            rebase = false;
+          };
           init.defaultBranch = "main";
+
         };
       };
       lazygit.enable = true;

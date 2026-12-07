@@ -6,18 +6,17 @@
       {
         imports = with homeAspects; [
           communication
-          # creative-2d
+          creative-2d
           # creative-3d
           # creative-audio
           # creative-games
-          # creative-video
+          creative-video
           dev-core
           dev-gui
           office
           plasma-manager
 
-          solaar
-          spotatui
+          spotifast
         ];
 
         home.packages = with pkgs; [

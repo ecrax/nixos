@@ -7,6 +7,7 @@
 
     creative-2d.imports = [
       pkgs-2d
+      affinity
     ];
 
     creative-3d.imports = [
@@ -29,7 +30,6 @@
     ];
 
     dev-core.imports = [
-      bun
       pkgs-dev
       direnv
       git

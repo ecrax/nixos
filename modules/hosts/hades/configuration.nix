@@ -2,6 +2,7 @@
 {
   configurations.nixos.hades = {
     stateVersion = "26.05";
+    cudaSupport = true;
 
     module = { pkgs, ... }: {
       # TODO: remove this once zotero updates
@@ -18,8 +19,12 @@
         vm
         nix-registry
         musnix
+        spotifast
 
         plasma-desktop
+
+        openlogi
+        affinity
       ];
 
       environment.systemPackages = with pkgs; [

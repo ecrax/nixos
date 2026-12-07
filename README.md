@@ -14,9 +14,6 @@ https://www.youtube.com/watch?v=Wn-6Ls-yJAQ
 https://vimjoyer.com/nixmap/#focus=nixos-flake
 
 ## leo todo
-- setup spotatui or other alternative spotify client
-- remove librewolf
-  - maybe keep small version of it as backup, but purge jonathan config
 - wallpaperengine for linux?
 - install zen/helium browser
   - with netflix support

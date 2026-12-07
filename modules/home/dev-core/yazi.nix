@@ -36,7 +36,6 @@
       # optional helpers yazi uses for previews, search and jumping
       home.packages = with pkgs; [
         sox
-        ffmpeg
         jq
         poppler-utils
         fd

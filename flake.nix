@@ -74,9 +74,13 @@
       url = "github:musnix/musnix";
     };
 
-    spotatui = {
-      url = "github:LargeModGames/spotatui";
+    spotifast = {
+      url = "github:crmne/spotifast";
       inputs.nixpkgs.follows = "nixpkgs";
+    };
+    psst = {
+      url = "github:jpochyla/psst";
+      flake = false;
     };
 
     zen-browser = {
@@ -94,6 +98,17 @@
       url = "github:nix-community/nix-vscode-extensions";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    openlogi = {
+      url = "github:AprilNEA/OpenLogi?dir=packaging";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
+    anyconnect-webauth = {
+      url = "github:z10n-dev/nixos-anyconnect-webauth";
+    };
+
+    affinity-nix.url = "github:mrshmllow/affinity-nix";
   };
 
   outputs = inputs: inputs.flake-parts.lib.mkFlake { inherit inputs; } (inputs.import-tree ./modules);

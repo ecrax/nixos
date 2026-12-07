@@ -22,15 +22,15 @@
           };
           font = {
             normal = {
-              family = "MesloLGM Nerd Font";
+              family = "JetBrainsMono Nerd Font";
               style = "Regular";
             };
             bold = {
-              family = "MesloLGM Nerd Font";
+              family = "JetBrainsMono Nerd Font";
               style = "Bold";
             };
             italic = {
-              family = "MesloLGM Nerd Font";
+              family = "JetBrainsMono Nerd Font";
               style = "Italic";
             };
           };

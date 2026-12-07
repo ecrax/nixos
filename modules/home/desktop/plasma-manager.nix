@@ -76,7 +76,7 @@
                 "org.kde.plasma.systemtray"
                 "org.kde.plasma.digitalclock"
               ];
-              hiding = "autohide";
+              hiding = "none";
             }
           ];
 

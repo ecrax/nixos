@@ -23,6 +23,10 @@
             type = lib.types.bool;
             default = true;
           };
+          cudaSupport = lib.mkOption {
+            type = lib.types.bool;
+            default = false;
+          };
           module = lib.mkOption {
             type = lib.types.deferredModule;
           };
@@ -39,6 +43,7 @@
         system,
         allowUnfree,
         stateVersion,
+        cudaSupport,
         ...
       }:
       lib.nixosSystem {
@@ -52,7 +57,7 @@
               hostPlatform = system;
               config.allowUnfree = allowUnfree;
               config.allowBroken = false;
-              # config.cudaSupport = true; # may cause a lot of recompilation
+              config.cudaSupport = cudaSupport; # may cause a lot of recompilation
               # overlays = [
               #   inputs.nur.overlays.default
               #   inputs.rust-overlay.overlays.default
@@ -80,11 +85,16 @@
                   "https://cache.nixos.org/"
                   "https://nix-community.cachix.org"
                   "https://cache.nixos-cuda.org"
+                  "https://cache.flox.dev" # https://flox.dev/docs/concepts/cuda-catalog-and-cache#configure-nix-to-use-the-flox-binary-cache
                 ];
                 trusted-public-keys = [
                   "nix-community.cachix.org-1:mB9FSh9qf2dCimDSUo8Zy7bkq5CX+/rkCWyvRCYg3Fs="
                   "cache.nixos-cuda.org:74DUi4Ye579gUqzH4ziL9IyiJBlDpMRn9MBN8oNan9M="
                   "cache.nixos.org-1:6NCHdD59X431o0gWypbMrAURkbJ16ZPMQFGspcDShjY="
+                ];
+                extra-substituters = [ "https://cache.forall.systems" ];
+                extra-trusted-public-keys = [
+                  "cache.forall.systems:5PmD7QO4MSF8YgyRZtkSGXRDo96H3bybIf2SsQh8ScI="
                 ];
               };
             };
