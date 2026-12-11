@@ -23,7 +23,7 @@
         plasma-desktop
 
         openlogi
-        affinity
+        # affinity
       ];
 
       environment.systemPackages = with pkgs; [

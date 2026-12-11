@@ -7,7 +7,7 @@
 
     creative-2d.imports = [
       pkgs-2d
-      affinity
+      # affinity
     ];
 
     creative-3d.imports = [
