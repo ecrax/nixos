@@ -8,7 +8,7 @@
           communication
           creative-2d
           # creative-3d
-          # creative-audio
+          creative-audio
           # creative-games
           creative-video
           dev-core
@@ -16,7 +16,7 @@
           office
           plasma-manager
 
-          spotifast
+          tidal
         ];
 
         home.packages = with pkgs; [

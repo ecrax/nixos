@@ -45,7 +45,7 @@
 
         wallpaper = lib.mkOption {
           type = lib.types.path;
-          default = "${pkgs.kdePackages.plasma-workspace-wallpapers}/share/wallpapers/DarkestHour/contents/images/2560x1600.jpg";
+          default = ../../../wallpapers/firewatch-1.jpg;
         };
       };
 
@@ -76,7 +76,7 @@
                 "org.kde.plasma.systemtray"
                 "org.kde.plasma.digitalclock"
               ];
-              hiding = "none";
+              hiding = "autohide";
             }
           ];
 
@@ -216,6 +216,10 @@
               "org.kde.kdecoration2"."ButtonsOnLeft" = "SF";
               Desktops.Number = {
                 value = 9;
+              };
+              Plugins = {
+                shakecursorEnabled = false;
+                screenedgeEnabled = false;
               };
             };
             breezerc.Common.ShadowSize = "ShadowNone";

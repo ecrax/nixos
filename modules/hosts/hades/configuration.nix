@@ -19,7 +19,6 @@
         vm
         nix-registry
         musnix
-        spotifast
 
         plasma-desktop
 

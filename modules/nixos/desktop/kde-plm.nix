@@ -11,7 +11,7 @@
       "plasmalogin.conf" = {
         text = ''
           [Greeter][Wallpaper][org.kde.image][General]
-          Image=file://${pkgs.kdePackages.plasma-workspace-wallpapers}/share/wallpapers/DarkestHour/contents/images/2560x1600.jpg
+          Image=file://${../../../wallpapers/firewatch-1.jpg}
         '';
         mode = "0444"; # 0644 originally
       };

@@ -74,15 +74,6 @@
       url = "github:musnix/musnix";
     };
 
-    spotifast = {
-      url = "github:crmne/spotifast";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-    psst = {
-      url = "github:jpochyla/psst";
-      flake = false;
-    };
-
     zen-browser = {
       url = "github:0xc000022070/zen-browser-flake";
       inputs.nixpkgs.follows = "nixpkgs";
