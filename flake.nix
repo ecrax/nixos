@@ -100,6 +100,8 @@
     };
 
     affinity-nix.url = "github:mrshmllow/affinity-nix";
+
+    nixpkgs-colmap.url = "github:NixOS/nixpkgs/nixos-26.05";
   };
 
   outputs = inputs: inputs.flake-parts.lib.mkFlake { inherit inputs; } (inputs.import-tree ./modules);

@@ -12,7 +12,7 @@
 
     creative-3d.imports = [
       pkgs-3d
-      blender
+      blender-launcher
     ];
 
     creative-audio.imports = [

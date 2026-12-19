@@ -29,7 +29,7 @@
         vulkan-tools
         mesa-demos
         libva-utils
-        nvtopPackages.nvidia
+        nvtop
       ];
     };
 }
