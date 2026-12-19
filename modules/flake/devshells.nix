@@ -11,6 +11,14 @@
         ];
       };
 
+      java = pkgs.mkShell {
+        packages = with pkgs; [
+          jdk21
+          maven
+          gradle
+        ];
+      };
+
       bun = pkgs.mkShell {
         packages = with pkgs; [
           bun
