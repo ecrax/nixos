@@ -5,6 +5,7 @@
       home.packages = with pkgs; [
         handbrake
         kdePackages.kdenlive
+        vlc
       ];
     };
 }
